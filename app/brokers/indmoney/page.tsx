@@ -54,11 +54,11 @@ const FAQ_SCHEMA = [
     },
     {
         q: "Does Arthveda support F&O for INDmoney?",
-        a: "Yes. The tradebook import brings in stocks and options, detecting the CE/PE contract on each row. Broker Sync pulls everything: stocks, futures, options, and MCX commodities, so from the day you connect, your futures come in too. Older futures trades can be logged by hand. The journal itself handles everything you trade, and the one stock-only surface is the screener (NSE, BSE and US stocks).",
+        a: "Yes. The tradebook import and Broker Sync both bring in stocks, futures, options, and MCX commodities, with the right contract on each trade. The journal itself handles everything you trade, and the one stock-only surface is the screener (NSE, BSE and US stocks).",
     },
     {
         q: "Is there a sync, or is it file upload only?",
-        a: "Both, for INDmoney. Import your tradebook (Excel or CSV) from the INDmoney app once for your history. After that, connect your INDstocks API access inside Arthveda, login each trading day with your authenticator code and MPIN, and use Sync to pull today's trades with one click. Arthveda never stores your MPIN.",
+        a: "Both, for INDmoney. Import your tradebook (Excel) from the INDmoney app once for your history. After that, connect your INDstocks API access inside Arthveda, login each trading day with your authenticator code and MPIN, and use Sync to pull today's trades with one click. Arthveda never stores your MPIN.",
     },
     {
         q: "I trade through more than one broker. Will it aggregate?",
@@ -310,10 +310,9 @@ export default function INDmoneyLandingPage() {
                                 </Link>{" "}
                                 app, open Stocks, go to Manage (or the Reports
                                 section), pick Tradebook or Transaction History,
-                                choose your date range, and download the Excel or
-                                CSV. If you can&apos;t find it, the Tax Filing
-                                Report usually carries a Trades tab with the same
-                                details.
+                                choose your date range, and download the Excel
+                                file. Upload it as is. The tax report won&apos;t
+                                work: it has no order IDs or trade times.
                             </Step>
                             <Step
                                 n="2"
@@ -341,9 +340,9 @@ export default function INDmoneyLandingPage() {
                                 your executions into trades automatically: one
                                 round trip becomes one trade with entry, scaling,
                                 exit, holding period, and after-charges PnL
-                                computed for you. Options contracts are read
-                                straight from the file, with the right underlying
-                                and strike.
+                                computed for you. Futures and options contracts
+                                are read straight from the file, with the right
+                                underlying, expiry and strike.
                             </Step>
                             <Step n="4" title="Explore your journal">
                                 Open Trades, Dashboard, Insights, and Reports.

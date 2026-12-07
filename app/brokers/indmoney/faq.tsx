@@ -22,13 +22,11 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
         q: "Does Arthveda support F&O for INDmoney?",
         a: (
             <>
-                Yes. The tradebook import brings in stocks and options, detecting
-                the CE/PE contract on each row. Broker Sync pulls everything:
-                stocks, futures, options, and MCX commodities, so from the day
-                you connect, your futures come in too. Older futures trades can
-                be logged by hand. The journal itself handles everything you
-                trade, and the one stock-only surface is the screener (NSE, BSE
-                and US stocks).
+                Yes. The tradebook import and Broker Sync both bring in stocks,
+                futures, options, and MCX commodities, with the right contract
+                on each trade. The journal itself handles everything you trade,
+                and the one stock-only surface is the screener (NSE, BSE and US
+                stocks).
             </>
         ),
     },
@@ -36,7 +34,7 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
         q: "Is there a sync, or is it file upload only?",
         a: (
             <>
-                Both, for INDmoney. Import your tradebook (Excel or CSV) from
+                Both, for INDmoney. Import your tradebook (Excel) from
                 the INDmoney app once for your history. After that, connect your
                 INDstocks API access inside Arthveda, login each trading day
                 with your authenticator code and MPIN, and use Sync to pull
