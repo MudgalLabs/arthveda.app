@@ -63,6 +63,31 @@ export function kindOf(u: Update): UpdateKind {
 
 const ENTRIES: Update[] = [
     {
+        slug: "chart-timeframes",
+        date: "2026-12-21",
+        title: "Seven timeframes on every stock chart",
+        summary:
+            "Read any stock from 1 minute to 1 month without leaving Arthveda. 1m, 5m, 15m, 1h, D, W and M on the screener, watchlists and symbol pages.",
+        tags: ["Discover", "Charts"],
+        keywords: [
+            "multi timeframe stock chart",
+            "intraday chart NSE stocks",
+            "5 minute chart Indian stocks",
+            "15 minute chart",
+            "weekly stock chart",
+            "monthly stock chart",
+            "stock screener with intraday charts",
+            "Arthveda charts",
+        ],
+        cover: {
+            src: "/images/updates/chart-timeframes-cover.png",
+            width: 2972,
+            height: 1564,
+            alt: "Infosys on a 15 minute chart in Arthveda, with a timeframe row above the candles: 1m, 5m, 15m, 1h, D, W and M",
+        },
+        og: { src: "/images/updates/chart-timeframes-og.jpg", width: 1200, height: 630 },
+    },
+    {
         // The cover uses IBKR's official logo (their brand page asks for
         // permission for this use; used knowingly, see
         // arthveda/docs/ibkr_integration.md). "Works with", never "x": IBKR
