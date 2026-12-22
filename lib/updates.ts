@@ -64,7 +64,7 @@ export function kindOf(u: Update): UpdateKind {
 const ENTRIES: Update[] = [
     {
         slug: "us-options",
-        date: "2026-12-22",
+        date: "2026-12-23",
         title: "Log US options: 571 stocks and ETFs, plus SPX and NDX",
         summary:
             "Log options on NVDA, TSLA, SPY and 568 more US stocks and ETFs, plus SPX and NDX index options. Type NVDA 180 CALL and pick the contract.",
