@@ -5,11 +5,13 @@ import ChartTimeframes from "@/content/updates/chart_timeframes";
 import CompareSymbols from "@/content/updates/compare_symbols";
 import InteractiveBrokers from "@/content/updates/interactive_brokers";
 import StatsOverTime from "@/content/updates/stats_over_time";
+import USOptions from "@/content/updates/us_options";
 import * as H2025 from "@/content/updates/history_2025";
 import * as H2026 from "@/content/updates/history_2026";
 
 // Post bodies by slug. Every UPDATES entry (lib/updates.ts) needs one here.
 export const UPDATE_BODIES: Record<string, ComponentType> = {
+    "us-options": USOptions,
     "chart-timeframes": ChartTimeframes,
     "interactive-brokers": InteractiveBrokers,
     "stats-over-time": StatsOverTime,

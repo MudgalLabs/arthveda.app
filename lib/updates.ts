@@ -63,6 +63,31 @@ export function kindOf(u: Update): UpdateKind {
 
 const ENTRIES: Update[] = [
     {
+        slug: "us-options",
+        date: "2026-12-22",
+        title: "Log US options: 571 stocks and ETFs, plus SPX and NDX",
+        summary:
+            "Log options on NVDA, TSLA, SPY and 568 more US stocks and ETFs, plus SPX and NDX index options. Type NVDA 180 CALL and pick the contract.",
+        tags: ["Journal", "F&O"],
+        keywords: [
+            "US options trading journal",
+            "options trading journal",
+            "SPX options journal",
+            "SPXW 0DTE trading journal",
+            "NDX options journal",
+            "log options trades",
+            "NVDA options trade log",
+            "Arthveda US options",
+        ],
+        cover: {
+            src: "/images/updates/us-options-cover.png",
+            width: 2871,
+            height: 1512,
+            alt: "Arthveda's Symbol search with NVDA 180 CALL typed in, listing NVIDIA 180 call contracts by expiry",
+        },
+        og: { src: "/images/updates/us-options-og.jpg", width: 1200, height: 630 },
+    },
+    {
         slug: "chart-timeframes",
         date: "2026-12-21",
         title: "Seven timeframes on every stock chart",

@@ -64,3 +64,9 @@ export const SYMBOLS_URL = IS_DEV
 export const DASHBOARD_URL = IS_DEV
     ? "http://localhost:6969/dashboard"
     : "https://arthveda.app/dashboard";
+
+// A blank trade form. Release posts about logging (US options) link here; the
+// app handles login if needed.
+export const NEW_TRADE_URL = IS_DEV
+    ? "http://localhost:6969/trades/new"
+    : "https://arthveda.app/trades/new";
