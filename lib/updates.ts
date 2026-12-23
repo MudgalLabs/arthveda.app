@@ -63,6 +63,31 @@ export function kindOf(u: Update): UpdateKind {
 
 const ENTRIES: Update[] = [
     {
+        slug: "day-journal",
+        date: "2026-12-25",
+        title: "Day journal: your plan, your review and your trades on one page",
+        summary:
+            "Write your plan before the open and your review after the close, next to the trades you took that day. Every date gets its own page.",
+        tags: ["Journal"],
+        keywords: [
+            "daily trading journal",
+            "trading diary",
+            "day trading journal",
+            "pre-market plan journal",
+            "post-market review",
+            "trading journal with calendar",
+            "trading journal India",
+            "Arthveda day journal",
+        ],
+        cover: {
+            src: "/images/updates/day-journal-cover.png",
+            width: 2904,
+            height: 1508,
+            alt: "Arthveda's Day journal on one date: the month's days with their P&L on the left, a morning plan and an evening review in the middle, and the day's trades on the right",
+        },
+        og: { src: "/images/updates/day-journal-og.jpg", width: 1200, height: 630 },
+    },
+    {
         slug: "us-options",
         date: "2026-12-23",
         title: "Log US options: 571 stocks and ETFs, plus SPX and NDX",

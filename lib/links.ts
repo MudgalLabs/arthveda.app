@@ -70,3 +70,8 @@ export const DASHBOARD_URL = IS_DEV
 export const NEW_TRADE_URL = IS_DEV
     ? "http://localhost:6969/trades/new"
     : "https://arthveda.app/trades/new";
+
+// The day journal, opened on today. The app handles login if needed.
+export const DAY_JOURNAL_URL = IS_DEV
+    ? "http://localhost:6969/day-journal"
+    : "https://arthveda.app/day-journal";
