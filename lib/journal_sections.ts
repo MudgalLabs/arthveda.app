@@ -1,5 +1,5 @@
 // Journal family page: a left-aligned hero, then a 2-up grid of feature cards
-// (8 cards, 4 rows). Copy + images are the v1 feature pages, re-homed here.
+// (12 cards, 6 rows). Copy + images are the v1 feature pages, re-homed here.
 // `id` is also used as the feature card's deep-link anchor.
 
 export interface JournalFeature {
@@ -25,9 +25,6 @@ export const JOURNAL_FEATURES: JournalFeature[] = [
         subheading:
             "Arthveda reads your whole journal and names the habits quietly costing you money, each with the rupees behind it, ranked by what hurts most.",
         image: "/images/product_journal_insights.png",
-        // The new Insights shot is 16:9 (more tabs + cards); the default 16:10
-        // frame would clip its left/right edges.
-        aspectClass: "aspect-[16/9]",
     },
     {
         id: "dashboard",
@@ -94,5 +91,29 @@ export const JOURNAL_FEATURES: JournalFeature[] = [
         subheading:
             "Track multiple trading accounts in one place, across brokers, strategies, and capital, without losing clarity.",
         image: "/images/product_journal_accounts.png",
+    },
+    {
+        id: "live",
+        label: "Live",
+        heading: "Everything you have open, on one screen.",
+        subheading:
+            "See every open trade across your accounts, what each one is up or down, and what you have already booked.",
+        image: "/images/product_journal_live.png",
+    },
+    {
+        id: "day-journal",
+        label: "Day Journal",
+        heading: "Write the plan. Then write what happened.",
+        subheading:
+            "Journal the day, not just the trade. Every entry is timestamped, so your morning plan stays separate from your evening review.",
+        image: "/images/product_journal_day_journal.png",
+    },
+    {
+        id: "benchmark",
+        label: "Benchmark",
+        heading: "Did you beat just holding the index?",
+        subheading:
+            "Put your returns next to Nifty 50, S&P 500 and more on one chart, net of charges, with deposits and withdrawals left out.",
+        image: "/images/product_journal_benchmark.png",
     },
 ];

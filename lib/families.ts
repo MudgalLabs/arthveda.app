@@ -49,7 +49,7 @@ export const FAMILIES: ProductFamily[] = [
         ctaLabel: "Explore Journal",
         href: "/product/journal",
         image: "/images/v2/product-journal-trade.png",
-        imageAlt: "An NVDA trade in the Arthveda Journal: three buys and three sells marked on the chart, net PnL of $1,838.52 after charges, 3.68R, tagged VCP, with the trader's notes below",
+        imageAlt: "An NVDA trade in the Arthveda Journal: three buys and three sells marked on the chart, net PnL of $1,712.70 after charges, 3.43R, tagged Pullback, with the trader's notes below",
         placeholderLabel: "Journal · trade review",
     },
     {
